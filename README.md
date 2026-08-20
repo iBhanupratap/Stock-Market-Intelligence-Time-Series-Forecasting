@@ -227,11 +227,3 @@ The application requires network access to retrieve Yahoo Finance data; the CAPM
 
 The repository does not include a future roadmap. Based on the current implementation, potential improvements would be to make the data/configuration assumptions user-configurable, provide clearer data-retrieval errors, use a trading-day calendar for forecast dates, document or validate supported environments, and compare forecasting approaches. These are suggestions rather than features currently implemented.
 
-## Author / Project Information
-
-- **Package name:** `time_series`
-- **Package version:** `0.0.1`
-- **Author recorded in `setup.py`:** Ayushi
-- **Email recorded in `setup.py`:** `techclasses0810@gmail.com`
-
-No license, repository URL, release history, notebook, or formal project documentation is included in the inspected files.
