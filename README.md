@@ -227,3 +227,5 @@ The application requires network access to retrieve Yahoo Finance data; the CAPM
 
 The repository does not include a future roadmap. Based on the current implementation, potential improvements would be to make the data/configuration assumptions user-configurable, provide clearer data-retrieval errors, use a trading-day calendar for forecast dates, document or validate supported environments, and compare forecasting approaches. These are suggestions rather than features currently implemented.
 
+#Author 
+BHANU
